@@ -323,7 +323,7 @@
 
 ## flask 
 
-- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Socket.IO integration for Flask applications.
+- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio
 
 ## framework 
 
@@ -714,7 +714,7 @@
 - [progval/Limnoria](https://github.com/progval/Limnoria) - A robust, full-featured, and user/programmer-friendly Python IRC bot, with many existing plugins.
 - [celery/celery](https://github.com/celery/celery) - Distributed Task Queue (development branch)
 - [miguelgrinberg/python-socketio](https://github.com/miguelgrinberg/python-socketio) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio
-- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Socket.IO integration for Flask applications.
+- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks
 - [maubot/maubot](https://github.com/maubot/maubot) - A plugin-based Matrix bot system.
 - [twisted/towncrier](https://github.com/twisted/towncrier) - Manage the release notes for your project.
